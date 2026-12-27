@@ -48,8 +48,8 @@ Die EXE ist nicht digital signiert, Windows kann deshalb beim Start warnen. Star
 - Anamnet fragt Geräte nur lesend und gedrosselt ab. Es rät keine Passwörter und meldet sich nicht an Weboberflächen an.
 - Die Abfragen können trotzdem Alarme auslösen, etwa in einem IDS. Stimme den Scan vorher ab, besonders in Netzen mit Steuerungs-, Gebäude- oder Medizintechnik.
 - Allgemeine SNMP-Communities (v1/v2c) gehen im Klartext an alle Geräte im Scope. Nutze möglichst SNMPv3.
-- Ein aktiver Scan startet erst, wenn du Geräte oder Netze angegeben hast. Die Methoden sind einzeln abwählbar.
-- Die Anfragen stehen im Anfrageprotokoll.
+- Ein aktiver Scan startet erst, wenn du Geräte oder Netze angegeben hast. Was Geräte per SNMP melden, gehört zu jedem Scan. Die übrigen Methoden sind einzeln abwählbar.
+- Die Anfragen eines Scans stehen im Anfrageprotokoll der Aufzeichnung. Die Werkzeuge unter „Tools“ schreiben kein solches Protokoll.
 
 ## Internet und Datenschutz
 
