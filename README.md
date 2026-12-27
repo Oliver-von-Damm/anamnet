@@ -1,5 +1,9 @@
 # Anamnet
 
+### [⬇ Anamnet für Windows herunterladen](https://github.com/Oliver-von-Damm/anamnet/releases)
+
+Auf der Downloadseite unter „Assets“ auf `anamnet.exe` klicken. Kostenlos, ohne Installation, Windows 10 oder 11 (64 Bit).
+
 Anamnet erfasst die Topologie eines Netzwerks für eine Erstaufnahme: Geräte, Verbindungen, Netze und VLANs, Spanning Tree, Active Directory und Wege ins Internet.
 
 Anamnet ist kostenlose Freeware für Windows und ein privates Projekt. Der Quellcode ist nicht öffentlich. Dieses Repository enthält Downloads, Dokumentation und die Issues.
