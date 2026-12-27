@@ -1,17 +1,19 @@
 # Anamnet
 
-Anamnet erfasst die Topologie eines Netzwerks für eine Erstaufnahme, zum Beispiel im Umfeld von ISO 27001: Geräte, Verbindungen, Netze und VLANs, Spanning Tree, Active Directory und Wege ins Internet.
+Anamnet erfasst die Topologie eines Netzwerks für eine Erstaufnahme: Geräte, Verbindungen, Netze und VLANs, Spanning Tree, Active Directory und Wege ins Internet.
 
 Anamnet ist kostenlose Freeware für Windows und ein privates Projekt. Der Quellcode ist nicht öffentlich. Dieses Repository enthält Downloads, Dokumentation und die Issues.
 
 > **Vorabversion:** Anamnet hat Version 1.0 noch nicht erreicht. Prüfe Ergebnisse, bevor du dich auf sie stützt.
 
-<!-- Bildschirmfoto nur aus der anonymisierten Musterdatei einfügen -->
+![Infrastrukturdiagramm eines erfundenen Netzes: Router, Switche, Access Points, Speicher und Server mit ihren Verbindungen](bilder/infrastruktur.png)
+
+*Infrastrukturdiagramm eines erfundenen Netzes*
 
 ## Funktionen
 
 - Aktiver und passiver Scan
-- Diagramme: physisch, Layer 3, Spanning Tree, WLAN, Storage, Software
+- Diagramme: Infrastruktur, Layer 2 (Spanning Tree, WLAN, Fabrics), Layer 3, Layer 4, Umgebungen
 - Hostliste, Netzwerkliste und Inventar
 - Auffälligkeiten, eingeteilt in Befund, Feststellung und Info
 - Einzelansicht je Gerät und Gesamtbericht
