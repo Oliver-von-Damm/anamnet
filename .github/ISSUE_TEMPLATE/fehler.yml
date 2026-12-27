@@ -1,0 +1,63 @@
+name: Fehler melden
+description: Etwas funktioniert nicht oder ein Ergebnis ist falsch
+title: "[Fehler] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dieses Issue ist öffentlich.** Lade keine Aufzeichnungen (`.anamnet`), Berichte, `anamnet.config` oder `.kdbx`-Dateien hoch. Schwärze IP- und MAC-Adressen, Namen und Zugangsdaten, auch in Bildern.
+  - type: input
+    id: version
+    attributes:
+      label: Version von Anamnet
+      placeholder: z. B. 0.90.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows-Version
+      options: ["Windows 11", "Windows 10", "Andere (bitte unten angeben)"]
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      options: ["Aktiver Scan", "Passiver Scan", "Diagramme", "Listen und Inventar", "Auffälligkeiten", "Bericht und Export", "Werkzeuge", "Start oder Absturz", "Anderes"]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Was ist passiert, und was hast du erwartet?
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Schritte zum Nachstellen
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: input
+    id: npcap
+    attributes:
+      label: Npcap-Version
+      description: Nur beim passiven Scan nötig
+  - type: textarea
+    id: protokoll
+    attributes:
+      label: Auszug aus dem Protokoll
+      description: "Bei Abstürzen: `%TEMP%\\anamnet-fehler.txt`. Vorher durchsehen und schwärzen."
+      render: text
+  - type: checkboxes
+    id: pruefung
+    attributes:
+      label: Vor dem Absenden
+      options:
+        - label: Meine Angaben enthalten keine Zugangsdaten, echten Adressen, Namen oder Kundendaten.
+          required: true

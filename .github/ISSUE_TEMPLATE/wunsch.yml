@@ -1,0 +1,28 @@
+name: Wunsch oder Idee
+description: Eine neue Funktion oder Verbesserung vorschlagen
+title: "[Wunsch] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dieses Issue ist öffentlich.** Bitte keine echten Adressen, Namen oder Kundendaten angeben.
+  - type: textarea
+    id: aufgabe
+    attributes:
+      label: Welche Aufgabe möchtest du lösen?
+    validations:
+      required: true
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: Wie könnte Anamnet dabei helfen?
+    validations:
+      required: true
+  - type: checkboxes
+    id: pruefung
+    attributes:
+      label: Vor dem Absenden
+      options:
+        - label: Meine Angaben enthalten keine echten Adressen, Namen oder Kundendaten.
+          required: true
