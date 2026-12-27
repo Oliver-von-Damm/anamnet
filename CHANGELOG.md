@@ -1,6 +1,6 @@
 # Änderungsprotokoll
 
-## 0.90.0 – {{DATUM}}
+## 0.90.0 – 27.12.2026
 
 Erste öffentliche Vorabversion.
 

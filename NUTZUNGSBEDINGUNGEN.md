@@ -1,6 +1,6 @@
 # Nutzungsbedingungen für Anamnet
 
-Stand: {{DATUM}}. Rechteinhaber: Oliver von Damm.
+Stand: 27.12.2026. Rechteinhaber: Oliver von Damm.
 
 Diese Bedingungen gelten für die Nutzung von Anamnet. Wer Anamnet startet, erkennt sie an. Die Lizenzen der Module Dritter stehen im Programm unter „Lizenzhinweise“.
 
