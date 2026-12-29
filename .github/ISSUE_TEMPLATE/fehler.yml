@@ -11,7 +11,7 @@ body:
     id: version
     attributes:
       label: Version von Anamnet
-      placeholder: z. B. 0.90.0
+      description: Steht in der Titelleiste des Programms
     validations:
       required: true
   - type: dropdown
@@ -47,7 +47,7 @@ body:
     id: npcap
     attributes:
       label: Npcap-Version
-      description: Nur beim passiven Scan nötig
+      description: Nur beim passiven Scan und bei Traceroute per UDP nötig
   - type: textarea
     id: protokoll
     attributes:
