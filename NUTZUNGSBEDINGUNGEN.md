@@ -47,7 +47,7 @@ Der Nutzer legt Scope, Ausschlüsse und Startbedingungen so fest, dass nur berec
 Anamnet überträgt keine Erhebungsdaten an Dritte. Es gibt keine Telemetrie und keine Suche nach Updates. Verbindungen ins Internet entstehen nur so:
 
 - Herstellerliste (IEEE) und Portregister (IANA): Abruf beim Start, höchstens alle 30 Tage, über die in der Konfiguration hinterlegten Links.
-- Weg ins Internet: Der aktive Scan sendet ICMP-Anfragen in Richtung des eingestellten Traceroute-Ziels. Das lässt sich abschalten.
+- Weg ins Internet: Der aktive Scan sendet ICMP-Anfragen, ohne Antwort auch UDP-Anfragen, in Richtung des eingestellten Traceroute-Ziels. Das lässt sich abschalten.
 - DNS: Fragen des Scans gehen an die DNS-Server des Messrechners. Ob diese sie weiterleiten, bestimmt deren Betreiber.
 - Werkzeuge unter „Tools“: nur auf Eingabe des Nutzers, zum Beispiel eine DNS-Frage an einen öffentlichen Server.
 
