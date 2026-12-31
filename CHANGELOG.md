@@ -1,5 +1,17 @@
 # Änderungsprotokoll
 
+## 0.90.2 – 31.12.2026
+
+- Netzwerkliste: weitere Netzrollen „VPN“, „RED“, „VoIP“, „HA“ und „AutoIP“, dazu Layer-2-Tunnel wie VXLAN und VPLS
+- Neue Liste „QoS“ mit Voice-VLAN, Klassen, Warteschlangen und Sprachqualität, dazu passende Auffälligkeiten
+- Traceroute führt auch über Router außerhalb des Scopes zu Netzen im Scope und liest MPLS-Labels (braucht Npcap)
+- Hostliste, „Gegenstelle › Port“: Einträge wie „kein Link“, „LAG inaktiv“, „vSwitch“ oder das bereitgestellte WLAN statt leerer Felder
+- Hostliste: „Host › Interface-Status“ ist anfangs eingeblendet und ergibt sich auch aus Antworten und der belegten Gegenstelle
+- Hostliste: Portstatus von Speichersystemen (Huawei, NetApp) und von Server-Netzwerkkarten laut iDRAC und iBMC
+- Layer-4-Diagramm zeigt ohne Auswahl auch Clients und offene Ports ohne gemessene Nutzer
+- SNMP: neuer Versuch, wenn ein Gerät bei der ersten Abfrage einen Fehler meldet
+- Mehrere falsche Gegenstellen, Standorte und Erreichbarkeiten berichtigt
+
 ## 0.90.1 – 29.12.2026
 
 - IPv6: Scan, Listen, Layer-3-Diagramm, Signalverfolgung und Werkzeuge arbeiten auch mit IPv6
